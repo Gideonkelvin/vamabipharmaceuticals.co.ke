@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+{% extends 'base.html' %}
+{% load static %}
+{% block body %}
+    <div class="container mt-5 mb-5 p-4 rounded-4"> <!-- Added mb-5 to create space above the footer -->
+        <h2 class="text-center mb-4 fw-bold text-success">Continuing Professional Development (CPD) Courses</h2>
+        
+        
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-2 g-4">
+            <div class="col">
+                <div class="card shadow-lg p-3 h-100 border-0 rounded-5" style="transition: transform 0.3s ease-in-out;">
+                    <div class="card-body text-center">
+                        <img src="{% static 'img/course5.png' %}" alt="Quality Control Icon" class="mb-3" style="width: 64px; height: 64px;">
+                        <h5 class="card-title fw-bold">Good Manufacturing Practices (GMP)</h5>
+                        <p class="card-text text-muted">Learn industry best practices to ensure product quality, regulatory compliance, and safe pharmaceutical manufacturing.</p>
+                        <a href="/#contact" class="btn btn-success rounded-pill px-4">Enroll Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card shadow-lg p-3 h-100 border-0 rounded-5" style="transition: transform 0.3s ease-in-out;">
+                    <div class="card-body text-center">
+                        <img src="{% static 'img/course4.png' %}" alt="Medicine Icon" class="mb-3" style="width: 64px; height: 64px;">
+                        <h5 class="card-title fw-bold">Handling of Antibiotics</h5>
+                        <p class="card-text text-muted">Understand the proper storage, prescription, and risks of antibiotics to combat antimicrobial resistance effectively.</p>
+                        <a href="/#contact" class="btn btn-danger rounded-pill px-4">Enroll Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card shadow-lg p-3 h-100 border-0 rounded-5" style="transition: transform 0.3s ease-in-out;">
+                    <div class="card-body text-center">
+                        <img src="{% static 'img/course2.png' %}" alt="Family Planning Icon" class="mb-3" style="width: 64px; height: 64px;">
+                        <h5 class="card-title fw-bold">Family Planning Methods</h5>
+                        <p class="card-text text-muted">Learn modern and traditional family planning methods, their effectiveness, and safe administration techniques.</p>
+                        <a href="/#contact" class="btn btn-success rounded-pill px-4">Enroll Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card shadow-lg p-3 h-100 border-0 rounded-5" style="transition: transform 0.3s ease-in-out;">
+                    <div class="card-body text-center">
+                        <img src="{% static 'img/course3.png' %}" alt="Mentorship Icon" class="mb-3" style="width: 64px; height: 64px;">
+                        <h5 class="card-title fw-bold">Guidance and Counselling</h5>
+                        <p class="card-text text-muted">Gain essential skills to support patients and clients through professional counselling and ethical guidance.</p>
+                        <a href="/#contact" class="btn btn-warning rounded-pill px-4">Enroll Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <style>
+        .card:hover {
+            transform: scale(1.05);
+        }
+    </style>
+{% endblock %}

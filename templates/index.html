@@ -1,0 +1,560 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block body %}
+{% load widget_tweaks %}
+
+
+  <main class="main">
+    <section id="hero" class="hero section">
+        <img src="{{ hero_section.background_image.url }}" alt="Hero Background" data-aos="fade-in">
+    
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <h2 data-aos="fade-up" data-aos-delay="100">{{ hero_section.title }}</h2>
+                    <p data-aos="fade-up" data-aos-delay="200">{{ hero_section.description }}</p>
+                    <div class="d-flex mt-4" data-aos="fade-up" data-aos-delay="300">
+                        <a href="#about" class="btn-get-started">{{ hero_section.button_text }}</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end of hero section -->
+
+
+
+
+
+<!-- Clients Section -->
+<section id="clients" class="clients section">
+  <div class="container" data-aos="fade-up" data-aos-delay="100">
+      <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+              {
+                  "loop": true,
+                  "speed": 600,
+                  "autoplay": {
+                      "delay": 5000
+                  },
+                  "slidesPerView": "auto",
+                  "pagination": {
+                      "el": ".swiper-pagination",
+                      "type": "bullets",
+                      "clickable": true
+                  },
+                  "breakpoints": {
+                      "320": {
+                          "slidesPerView": 2,
+                          "spaceBetween": 40
+                      },
+                      "480": {
+                          "slidesPerView": 3,
+                          "spaceBetween": 60
+                      },
+                      "640": {
+                          "slidesPerView": 4,
+                          "spaceBetween": 80
+                      },
+                      "992": {
+                          "slidesPerView": 6,
+                          "spaceBetween": 120
+                      }
+                  }
+              }
+          </script>
+          <div class="swiper-wrapper align-items-center">
+              {% for client in clients %}
+              <div class="swiper-slide">
+                  <img src="{{ client.logo.url }}" class="img-fluid" alt="{{ client.name }}">
+              </div>
+              {% endfor %}
+          </div>
+          <div class="swiper-pagination"></div>
+      </div>
+  </div>
+</section><!-- /Clients Section -->
+
+
+
+
+
+
+
+
+
+    <!-- About Section -->
+    <section id="about" class="about section section-bg dark-background">
+
+      <div class="container position-relative">
+
+        <div class="row gy-5">
+
+          <div class="content col-xl-5 d-flex flex-column" data-aos="fade-up" data-aos-delay="100">
+            <h3>Committed to High-Quality Healthcare Service</h3>
+            <p>
+              Vamabi Pharmacy is committed to providing high-quality pharmaceutical products and exceptional service. We aim to improve the well-being of the community by offering a range of medications, health products, and expert healthcare advice. Whether you need prescription drugs, over-the-counter medications, or professional health guidance, we are here to assist you.
+            </p>
+            <a href="#" class="about-btn align-self-center align-self-xl-start"><span>About us</span> <i class="bi bi-chevron-right"></i></a>
+          </div>
+
+          <div class="col-xl-7" data-aos="fade-up" data-aos-delay="200">
+            <div class="row gy-4">
+
+              <div class="col-md-6 icon-box position-relative">
+                <i class="bi bi-briefcase"></i>
+                <h4><a href="" class="stretched-link">Mission Statement</a></h4>
+                <p>To provide accessible, innovative, and quality pharmaceutical solutions that enhance health and improve lives</p>
+              </div><!-- Icon-Box -->
+
+              <div class="col-md-6 icon-box position-relative">
+                <i class="bi bi-gem"></i>
+                <h4><a href="" class="stretched-link">Vision</a></h4>
+                <p>To become a global leader in delivering trusted healthcare products, fostering wellness, and advancing medical innovation.</p>
+              </div><!-- Icon-Box -->
+
+              <div class="col-md-6 icon-box position-relative">
+                <i class="bi bi-broadcast"></i>
+                <h4><a href="" class="stretched-link">Objective</a></h4>
+                <p>Promoting eco-friendly practices in pharmaceutical production and distribution to support a healthier planet.</p>
+              </div><!-- Icon-Box -->
+
+              <div class="col-md-6 icon-box position-relative">
+                <i class="bi bi-easel"></i>
+                <h4><a href="" class="stretched-link">Objective</a></h4>
+                <p>Prioritizing the well-being of our customers by ensuring high-quality and reliable pharmaceutical products.</p>
+              </div><!-- Icon-Box -->
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+
+
+
+
+
+
+    <!-- Tabs Section -->
+<section id="tabs" class="tabs section">
+  <div class="container">
+    <!-- Tabs Navigation -->
+    <ul class="nav nav-tabs row d-flex" data-aos="fade-up" data-aos-delay="100">
+      <li class="nav-item col-3">
+        <a class="nav-link active show" data-bs-toggle="tab" data-bs-target="#tabs-tab-1">
+          <i class="bi bi-binoculars"></i>
+          <h4 class="d-none d-lg-block">Vamabi Pharmacy Services</h4>
+        </a>
+      </li>
+      <li class="nav-item col-3">
+        <a class="nav-link" data-bs-toggle="tab" data-bs-target="#tabs-tab-2">
+          <i class="bi bi-box-seam"></i>
+          <h4 class="d-none d-lg-block">Expert Pharmaceutical Care</h4>
+        </a>
+      </li>
+      <li class="nav-item col-3">
+        <a class="nav-link" data-bs-toggle="tab" data-bs-target="#tabs-tab-3">
+          <i class="bi bi-brightness-high"></i>
+          <h4 class="d-none d-lg-block">Trusted Health Advice</h4>
+        </a>
+      </li>
+      <li class="nav-item col-3">
+        <a class="nav-link" data-bs-toggle="tab" data-bs-target="#tabs-tab-4">
+          <i class="bi bi-command"></i>
+          <h4 class="d-none d-lg-block">Efficient Medicine Delivery</h4>
+        </a>
+      </li>
+    </ul><!-- End Tab Nav -->
+
+    <!-- Tabs Content -->
+    <div class="tab-content" data-aos="fade-up" data-aos-delay="200">
+      <!-- Tab 1 Content -->
+      <div class="tab-pane fade active show" id="tabs-tab-1">
+        <div class="row">
+          <!-- Left column for text content -->
+          <div class="col-lg-6 order-2 order-lg-1 mt-3 mt-lg-0">
+            <h3>Vamabi Pharmacy offers a wide range of services tailored to your health needs.</h3>
+            <p class="fst-italic">
+              At Vamabi, we provide expert pharmaceutical care, personalized medication management, and patient counseling.
+            </p>
+            <ul>
+              <li><i class="bi bi-check2-all"></i>
+                <span>Comprehensive prescription filling services with expert consultation.</span>
+              </li>
+              <li><i class="bi bi-check2-all"></i> <span>Over-the-counter remedies and health solutions.</span></li>
+              <li><i class="bi bi-check2-all"></i> <span>Medications for chronic health conditions are available.</span></li>
+            </ul>
+            <p>
+              Whether you need advice on drug interactions or help with managing your medication regimen, our pharmacists are here to support your well-being.
+            </p>
+          </div>
+          
+          <!-- Right column for image -->
+          <div class="col-lg-6 order-1 order-lg-2 text-center">
+            <img src="{% static 'img/img2.jpg' %}" alt="Vamabi Pharmacy" class="img-fluid">
+          </div>
+        </div>
+      </div><!-- End Tab Content Item -->
+
+      <!-- Tab 2 Content -->
+      <div class="tab-pane fade" id="tabs-tab-2">
+        <div class="row">
+          <div class="col-lg-6 order-2 order-lg-1 mt-3 mt-lg-0">
+            <h3>We provide trusted medication advice and expert health management for all ages.</h3>
+            <p>
+              Vamabi’s pharmacists are always ready to provide professional guidance on medication usage and side effects.
+            </p>
+            <p class="fst-italic">
+              Our focus is on offering reliable health advice to help you manage your condition safely.
+            </p>
+            <ul>
+              <li><i class="bi bi-check2-all"></i> <span>Personalized consultations for your medication needs.</span></li>
+              <li><i class="bi bi-check2-all"></i> <span>Proper guidance on the safe use of prescription drugs.</span></li>
+              <li><i class="bi bi-check2-all"></i> <span>Medication management for chronic conditions.</span></li>
+              <li><i class="bi bi-check2-all"></i> <span>Allergy and vaccine advice tailored to your needs.</span></li>
+            </ul>
+          </div>
+          <div class="col-lg-6 order-1 order-lg-2 text-center">
+            <img src="{% static 'img/med3.jpg' %}" alt="Expert Pharmaceutical Care" class="img-fluid">
+          </div>
+        </div>
+      </div><!-- End Tab Content Item -->
+
+      <!-- Tab 3 Content -->
+      <div class="tab-pane fade" id="tabs-tab-3">
+        <div class="row">
+          <div class="col-lg-6 order-2 order-lg-1 mt-3 mt-lg-0">
+            <h3>Vamabi Pharmacy offers tailored solutions to enhance your health and wellness.</h3>
+            <p>
+              At Vamabi, we aim to educate and support our clients through every stage of their healthcare journey.
+            </p>
+            <ul>
+              <li><i class="bi bi-check2-all"></i> <span>In-depth consultations for managing complex health conditions.</span></li>
+              <li><i class="bi bi-check2-all"></i> <span>Holistic health advice from certified pharmacy experts.</span></li>
+              <li><i class="bi bi-check2-all"></i> <span>Health screenings for early disease detection.</span></li>
+            </ul>
+            <p class="fst-italic">
+              Trust Vamabi to provide expert insights and practical solutions to maintain your health long-term.
+            </p>
+          </div>
+          <div class="col-lg-6 order-1 order-lg-2 text-center">
+            <img src="{% static 'img/med2.jpg' %}" alt="Health and Wellness Solutions" class="img-fluid">
+          </div>
+        </div>
+      </div><!-- End Tab Content Item -->
+
+      <!-- Tab 4 Content -->
+      <div class="tab-pane fade" id="tabs-tab-4">
+        <div class="row">
+          <div class="col-lg-6 order-2 order-lg-1 mt-3 mt-lg-0">
+            <h3>Vamabi ensures timely and efficient delivery of essential medications.</h3>
+            <p>
+              Experience the convenience of having your prescriptions delivered right to your doorstep, on time.
+            </p>
+            <p class="fst-italic">
+              We offer fast and reliable delivery services, so you never miss your medication.
+            </p>
+            <ul>
+              <li><i class="bi bi-check2-all"></i> <span>Free delivery on selected medications within local areas.</span></li>
+              <li><i class="bi bi-check2-all"></i> <span>Online ordering for your convenience, with direct delivery.</span></li>
+              <li><i class="bi bi-check2-all"></i> <span>24/7 support for urgent medication requests.</span></li>
+            </ul>
+          </div>
+          <div class="col-lg-6 order-1 order-lg-2 text-center">
+            <img src="{% static 'img/med1.jpg' %}" alt="Efficient Medicine Delivery" class="img-fluid">
+          </div>
+        </div>
+      </div><!-- End Tab Content Item -->
+    </div><!-- End Tab Content -->
+  </div><!-- End Container -->
+</section><!-- /Tabs Section -->
+
+
+
+
+
+
+    <!-- Services Section -->
+<section id="services" class="services section section-bg dark-background">
+
+  <!-- Section Title -->
+  <div class="container section-title" data-aos="fade-up">
+    <h2>Services</h2>
+    <p>Your trusted partner in healthcare, providing expert pharmaceutical solutions for all your needs.</p>
+  </div><!-- End Section Title -->
+
+  <div class="container">
+
+    <div class="row gy-4">
+
+      <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="service-item d-flex position-relative h-100">
+          <i class="bi bi-briefcase icon flex-shrink-0"></i>
+          <div>
+            <h4 class="title"><a href="#services" class="stretched-link">Prescription Services</a></h4>
+            <p class="description">Efficient and accurate prescription filling with expert advice from our pharmacists.</p>
+          </div>
+        </div>
+      </div><!-- End Service Item -->
+
+      <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="service-item d-flex position-relative h-100">
+          <i class="bi bi-card-checklist icon flex-shrink-0"></i>
+          <div>
+            <h4 class="title"><a href="#services" class="stretched-link">Medication Management</a></h4>
+            <p class="description">Personalized medication reviews to ensure safe and effective drug therapy management.</p>
+          </div>
+        </div>
+      </div><!-- End Service Item -->
+
+      <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
+        <div class="service-item d-flex position-relative h-100">
+          <i class="bi bi-bar-chart icon flex-shrink-0"></i>
+          <div>
+            <h4 class="title"><a href="#services" class="stretched-link">Health Screenings</a></h4>
+            <p class="description">We offer vital health screenings for early detection of potential health issues.</p>
+          </div>
+        </div>
+      </div><!-- End Service Item -->
+
+      <div class="col-md-6" data-aos="fade-up" data-aos-delay="400">
+        <div class="service-item d-flex position-relative h-100">
+          <i class="bi bi-binoculars icon flex-shrink-0"></i>
+          <div>
+            <h4 class="title"><a href="#services" class="stretched-link">Consultations</a></h4>
+            <p class="description">Professional consultations to address your specific health concerns and questions.</p>
+          </div>
+        </div>
+      </div><!-- End Service Item -->
+
+      <div class="col-md-6" data-aos="fade-up" data-aos-delay="500">
+        <div class="service-item d-flex position-relative h-100">
+          <i class="bi bi-brightness-high icon flex-shrink-0"></i>
+          <div>
+            <h4 class="title"><a href="#services" class="stretched-link">Wellness Programs</a></h4>
+            <p class="description">Comprehensive wellness programs aimed at improving overall health and vitality.</p>
+          </div>
+        </div>
+      </div><!-- End Service Item -->
+
+      <div class="col-md-6" data-aos="fade-up" data-aos-delay="600">
+        <div class="service-item d-flex position-relative h-100">
+          <i class="bi bi-calendar4-week icon flex-shrink-0"></i>
+          <div>
+            <h4 class="title"><a href="#services" class="stretched-link">Home Delivery</a></h4>
+            <p class="description">Convenient home delivery for your medications and health products, right to your doorstep.</p>
+          </div>
+        </div>
+      </div><!-- End Service Item -->
+
+    </div>
+
+  </div>
+
+</section><!-- /Services Section -->
+
+
+
+
+<!-- testimonials -->
+<section id="testimonials" class="testimonials section">
+
+  <!-- Section Title -->
+  <div class="container section-title" data-aos="fade-up">
+    <h2>Testimonials</h2>
+    <p>What our clients say about us</p>
+  </div>
+
+  <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+    <div class="swiper init-swiper">
+      <script type="application/json" class="swiper-config">
+        {
+          "loop": true,
+          "speed": 600,
+          "autoplay": {
+            "delay": 5000
+          },
+          "slidesPerView": "auto",
+          "pagination": {
+            "el": ".swiper-pagination",
+            "type": "bullets",
+            "clickable": true
+          },
+          "breakpoints": {
+            "320": {
+              "slidesPerView": 1,
+              "spaceBetween": 40
+            },
+            "1200": {
+              "slidesPerView": 3,
+              "spaceBetween": 10
+            }
+          }
+        }
+      </script>
+      <div class="swiper-wrapper">
+        {% for testimonial in testimonials %}
+        <div class="swiper-slide">
+          <div class="testimonial-item">
+            <img src="{{ testimonial.image.url }}" class="testimonial-img" alt="{{ testimonial.name }}">
+            <h3>{{ testimonial.name }}</h3>
+            <h4>{{ testimonial.role }}</h4>
+            <div class="stars">
+              {% for star in testimonial.stars  %}
+              <i class="bi bi-star-fill"></i>
+              {% endfor %}
+            </div>
+            <p>
+              <i class="bi bi-quote quote-icon-left"></i>
+              <span>{{ testimonial.quote }}</span>
+              <i class="bi bi-quote quote-icon-right"></i>
+            </p>
+          </div>
+        </div><!-- End testimonial item -->
+        {% endfor %}
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+  
+<!-- FAQ AREA -->
+    <section id="faq" class="faq section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Frequently Asked Questions</h2>
+        <p>Find Responses To The Commonly Asked Questions</p>
+      </div><!-- End Section Title -->
+    
+      <div class="container">
+    
+        <div class="row justify-content-center">
+    
+          <div class="col-lg-10" data-aos="fade-up" data-aos-delay="100">
+    
+            <div class="faq-container">
+    
+              {% for faq in faqs %}
+              <div class="faq-item {% if forloop.first %}faq-active{% endif %}">
+                <h3>{{ faq.question }}</h3>
+                <div class="faq-content">
+                  <p>{{ faq.answer }}</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+              {% endfor %}
+    
+            </div>
+    
+          </div><!-- End Faq Column-->
+    
+        </div>
+    
+      </div>
+    
+    </section><!-- /Faq Section -->
+    
+
+
+
+  
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact</h2>
+        <p>We're Just A phone Call Away</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+          <div class="col-lg-6 ">
+            <div class="row gy-4">
+
+              <div class="col-lg-12">
+                <div class="info-item d-flex flex-column justify-content-center align-items-center" data-aos="fade-up" data-aos-delay="200">
+                  <i class="bi bi-geo-alt"></i>
+                  <h3>Address</h3>
+                  <p>Bomet,Kenya</p>
+                </div>
+              </div><!-- End Info Item -->
+
+              <div class="col-md-6">
+                <div class="info-item d-flex flex-column justify-content-center align-items-center" data-aos="fade-up" data-aos-delay="300">
+                  <i class="bi bi-telephone"></i>
+                  <h3>Call Us</h3>
+                  <p>+254 787 826789</p>
+                </div>
+              </div><!-- End Info Item -->
+
+              <div class="col-md-6">
+                <div class="info-item d-flex flex-column justify-content-center align-items-center" data-aos="fade-up" data-aos-delay="400">
+                  <i class="bi bi-envelope"></i>
+                  <h3>Email Us</h3>
+                  <p>vamabipharm@gmail.com</p>
+                </div>
+              </div><!-- End Info Item -->
+
+            </div>
+          </div>
+
+
+
+          <div class="col-lg-6">
+            <form action="{% url 'contact_us' %}" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="500">
+              {% csrf_token %}
+              <div class="row gy-4">
+
+                <div class="col-md-6">
+                  <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+                </div>
+
+                <div class="col-md-6 ">
+                  <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <textarea class="form-control" name="message" rows="4" placeholder="Message" required=""></textarea>
+                </div>
+
+                <div class="col-md-12 text-center">
+                  <div class="loading">Sending</div>
+                  <div class="error-message"></div>
+                  <div class="sent-message">Your message has been sent. Thank you!</div>
+
+                  <button type="submit">Send Message</button>
+                </div>
+
+              </div>
+            </form>
+          </div><!-- End Contact Form -->
+        
+        
+      </div>
+
+    </section><!-- /Contact Section -->
+
+  </main>
+{% endblock %}

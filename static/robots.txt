@@ -1,0 +1,10 @@
+# Allow all crawlers full access to the site
+User-agent: *
+Disallow: /admin/           # Disallow crawlers from accessing the admin section
+Disallow: /private/         # Disallow crawlers from private directories
+Allow: /public/             # Allow crawlers to access the public directory
+Disallow: /checkout/        # Disallow crawlers from indexing checkout pages
+Disallow: /cart/            # Disallow crawlers from indexing cart pages
+
+# Specify location of sitemap
+Sitemap: https://vamabipharmaceuticals.co.ke/sitemap.xml
